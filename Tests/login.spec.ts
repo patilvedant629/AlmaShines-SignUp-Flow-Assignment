@@ -4,7 +4,7 @@ test('User can login', async ({ page }) => {
 
     await page.goto('/dtc/account');
 
-   await page.locator('#email').fill('vedantpatilvip71');
+   await page.locator('#email').fill('vedantpatilvp629');
 
    await page.locator('#emailBtn').click();
 
@@ -14,7 +14,7 @@ test('User can login', async ({ page }) => {
 
 await page.locator('#email').clear();
 
-const email = 'vedantpatilvip71@gmail.com';
+const email = 'vedantpatilvp629@gmail.com';
 
 await page.locator('#email').fill(email);
 
